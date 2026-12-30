@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Sparkles, ShieldCheck, Truck, Scissors } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { CatalogBrowser } from "@/components/CatalogBrowser";
+import { RoyalExperienceSections } from "@/components/RoyalExperienceSections";
 
 export const dynamic = "force-dynamic";
 
@@ -214,8 +215,11 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* SHAGUN GIFT, जोड़े का आशीर्वाद & VIP PASS */}
+      <RoyalExperienceSections />
+
       {/* HERITAGE & PROMISE BAND */}
-      <section className="bg-charcoal text-ivory border-y border-gold/25 mt-12">
+      <section className="bg-charcoal text-ivory border-y border-gold/25">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5">

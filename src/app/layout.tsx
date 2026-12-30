@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Plus_Jakarta_Sans,
+  Noto_Sans_Devanagari,
+} from "next/font/google";
 import "./globals.css";
 import { CartProvider } from "@/components/CartContext";
 import { Navbar } from "@/components/Navbar";
@@ -21,6 +25,13 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const devanagari = Noto_Sans_Devanagari({
+  subsets: ["devanagari"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-devanagari",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: "UNIQPAL — Luxury Indian Couture, Bridal Lehengas & Rajputi Poshaks",
   description:
@@ -35,7 +46,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${jakarta.variable} scroll-smooth`}
+      className={`${cormorant.variable} ${jakarta.variable} ${devanagari.variable} scroll-smooth`}
     >
       <body className="min-h-screen flex flex-col bg-ivory text-espresso font-sans antialiased">
         <CartProvider>

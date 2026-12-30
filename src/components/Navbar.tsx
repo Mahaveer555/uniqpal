@@ -13,6 +13,12 @@ const NAV_LINKS = [
   { label: "Jewellery", href: "/collections?collection=bridal-jewellery" },
 ];
 
+const EXPERIENCE_LINKS = [
+  { label: "Shagun Gift", href: "/#shagun-gift" },
+  { label: "🙏 जोड़े का आशीर्वाद", href: "/#jode-ka-aashirvad" },
+  { label: "VIP Pass", href: "/#vip-pass" },
+];
+
 export function Navbar() {
   const { itemCount, openCart } = useCart();
   const [scrolled, setScrolled] = useState(false);
@@ -115,6 +121,24 @@ export function Navbar() {
             </button>
           </div>
         </div>
+
+        {/* Dedicated Experience Bar: Shagun Gift | 🙏 जोड़े का आशीर्वाद | VIP Pass */}
+        <div className="border-t border-parchment/80 bg-ivory/95">
+          <nav
+            aria-label="Special wedding experiences"
+            className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-center gap-6 sm:gap-12 overflow-x-auto py-2.5"
+          >
+            {EXPERIENCE_LINKS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="text-xs sm:text-[13px] font-medium tracking-[0.04em] text-espresso hover:text-gold-deep transition-colors whitespace-nowrap shrink-0"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
       </header>
 
       {/* Mobile Drawer */}
@@ -150,6 +174,16 @@ export function Navbar() {
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
                   className="py-4 text-xs tracking-[0.2em] uppercase text-espresso hover:text-gold-deep transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              {EXPERIENCE_LINKS.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMobileOpen(false)}
+                  className="py-4 text-sm font-medium text-espresso hover:text-gold-deep transition-colors"
                 >
                   {link.label}
                 </Link>

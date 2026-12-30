@@ -16,7 +16,8 @@
   --color-emerald-deep: #1e4335;
 
   --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-jakarta), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+  --font-hindi: var(--font-devanagari), var(--font-jakarta), system-ui, sans-serif;
 }
 
 html {

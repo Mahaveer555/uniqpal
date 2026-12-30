@@ -77,6 +77,15 @@ export function Footer() {
             <Link href="/collections" className="hover:text-gold-light transition-colors">
               Full Catalog
             </Link>
+            <Link href="/#shagun-gift" className="hover:text-gold-light transition-colors">
+              Shagun Gift
+            </Link>
+            <Link href="/#jode-ka-aashirvad" className="hover:text-gold-light transition-colors">
+              🙏 जोड़े का आशीर्वाद
+            </Link>
+            <Link href="/#vip-pass" className="hover:text-gold-light transition-colors">
+              VIP Pass
+            </Link>
             <Link href="/admin" className="hover:text-gold-light transition-colors">
               Atelier Admin
             </Link>
