@@ -23,11 +23,11 @@ export async function GET(req: NextRequest) {
     }
     if (q) {
       where.OR = [
-        { title: { contains: q } },
-        { sku: { contains: q } },
-        { category: { contains: q } },
-        { color: { contains: q } },
-        { event: { contains: q } },
+        { title: { contains: q, mode: "insensitive" } },
+        { sku: { contains: q, mode: "insensitive" } },
+        { category: { contains: q, mode: "insensitive" } },
+        { color: { contains: q, mode: "insensitive" } },
+        { event: { contains: q, mode: "insensitive" } },
       ];
     }
 

@@ -149,7 +149,7 @@ export function AdminOrdersClient({
           {
             label: "Live Catalog SKUs",
             value: totalProducts,
-            sub: "Seeded in SQLite",
+            sub: "Live in Postgres",
           },
         ].map((kpi) => (
           <div

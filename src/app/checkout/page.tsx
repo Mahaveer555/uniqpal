@@ -612,7 +612,7 @@ export default function CheckoutPage() {
 
           <div className="flex items-center justify-center gap-2 text-[10px] tracking-[0.16em] uppercase text-muted">
             <ShieldCheck className="w-3.5 h-3.5 text-gold-deep" />
-            Server-Verified Pricing · SQLite Order Persistence
+            Server-Verified Pricing · Postgres Order Persistence
           </div>
         </aside>
       </form>
